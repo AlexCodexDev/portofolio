@@ -52,7 +52,7 @@ export default function Experience() {
   return (
     <>
         <Flex
-            id="experience"
+            id="experiences"
             scrollMarginTop="100px"
             w="100%"
             justify="center"
