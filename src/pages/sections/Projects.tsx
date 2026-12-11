@@ -3,29 +3,64 @@ import logo from "../../assets/alexcodex.svg";
 import { FaGithub } from "react-icons/fa6";
 import { Stars } from "lucide-react";
 
-export default function Projects() {
+interface Props {
+    count: (total: number) => void;
+}
+
+export default function Projects({ count }: Props) {
     const projects = [
         {
-            title: "Ticketflow",
-            description: "Built to help teams manage support requests efficiency through structured ticket workflows, status tracking and centralized communication.",
-            tools: [
-                { label: "React" },
-                { label: "ExpressJS" },
-                { label: "MySQL" }
-            ],
-            github: "https://github.com/AkatsukiYori/ticketflow"
-        },
-        {
             title: "Form Customer",
-            description: "A digital customer form platform that simplifies data collection, validation and submission processes through an intuitive user interface.",
+            description: `A digital customer form platform that simplifies data collection,
+                validation and submission processes through an intuitive user interface.`,
             tools: [
-                { label: "Bootstrap 5" },
                 { label: "Laravel" },
+                { label: "JQuery" },
+                { label: "Bootstrap 5" },
                 { label: "MySQL" }
             ],
             github: ""
         },
+        {
+            title: "Ticketflow",
+            description: `Built to help teams manage support requests efficiency through structured ticket workflows,
+                status tracking and centralized communication.`,
+            tools: [
+                { label: "React" },
+                { label: "ExpressJS" },
+                { label: "TypeScript" },
+                { label: "Prisma" }
+            ],
+            github: "https://github.com/AkatsukiYori/ticketflow"
+        },
+        {
+            title: "SigmaBrain",
+            description: `SigmaBrain is an interactive educational platform designed to make learning more engaging
+                for students from elementary to vocational high school and college levevls. It offers three main subjects:
+                Mathematics, Indonesian Language, and English, presented through interactive quizzes and game-based learning experiences.`,
+            tools: [
+                { label: "React" },
+                { label: "ExpressJS" },
+                { label: "TypeScript" },
+                { label: "MySQL" }
+            ],
+            github: "https://github.com/AlexCodexDev/SigmaBrain"
+        },
+        {
+            title: "CashFlow",
+            description: `Personal finance dashboard designed to help users track income and expenses, monitor spending habits, manage budgets,
+                and gain insights into their financial behavior through interactive analytics.`,
+            tools: [
+                { label: "React" },
+                { label: "ExpressJS" },
+                { label: "TypeScript" },
+                { label: "Drizzle" }
+            ],
+            github: "https://github.com/AlexCodexDev/CashFlow"
+        },
     ];
+
+    count(projects.length);
 
   return (
     <>
@@ -79,7 +114,7 @@ export default function Projects() {
                 mt={8}
                 w="100%"
             >
-                {projects.map((item, index) => (
+                {projects.slice(0, 6).map((item, index) => (
                     <GridItem
                         key={index}
                     >
@@ -117,6 +152,7 @@ export default function Projects() {
                             </Card.Body>
                             <Card.Footer>
                                 <Button
+                                    asChild
                                     variant="solid"
                                     backgroundColor="var(--btn-primary)"
                                     borderColor="var(--bg-primary)"
@@ -125,7 +161,9 @@ export default function Projects() {
                                         backgroundColor: "var(--btn-primary-hover)"
                                     }}
                                 >
-                                    <FaGithub /> Github
+                                    <a href={item.github} target="_blank" rel="noopener noreferrer">
+                                        <FaGithub /> Github
+                                    </a>
                                 </Button>
                             </Card.Footer>
                         </Card.Root>

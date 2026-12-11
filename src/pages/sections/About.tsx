@@ -51,15 +51,17 @@ export default function About() {
             </Box>
             <Stack flex={{ base: "", lg: 2 }} gapY={4}>
               <Text fontSize={{ base: "md", lg: "lg" }} textAlign="justify">
-                Mahasiswa Teknik Informatika di Universitas Widya Dharma Pontianak dengan pengalaman dalam pengembangan aplikasi web,
-                dukungan teknis IT, serta pengelolaan infrastruktur jaringan dan perangkat keras. Saat ini berperan sebagai IT Support
-                yang terlibat dalam pemeliharaan sistem, troubleshooting perangkat dan jaringan, serta pengembangan solusi perangkat
-                lunak untuk mendukung kebutuhan operasional perusahaan.
+                I am an Informatics Engineering student at Widya Dharma University Pontianak with a strong interest in information technology, particularly in IT support, infrastructure management, and software development. I currently work as an IT Support professional,
+                where I am involved in maintaining IT systems, ensuring hardware and network reliability, and providing technical assistance to support daily business operations. My experience in IT Support includes troubleshooting hardware and software issues,
+                diagnosing network connectivity problems, performing system maintenance, configuring devices, and assisting users in resolving technical difficulties. I also have an understanding of network infrastructure, operating systems, and server environments,
+                allowing me to approach technical problems systematically and identify effective solutions.
               </Text>
+
               <Text fontSize={{ base: "md", lg: "lg" }} textAlign="justify">
-                Memiliki pengalaman dalam membangun aplikasi berbasis web menggunakan teknologi modern, mulai dari perancangan sistem,
-                pengembangan fitur, hingga implementasi dan pemeliharaan. Terbiasa bekerja secara kolaboratif, memiliki kemampuan
-                analisis yang baik, serta mampu beradaptasi dengan cepat terhadap teknologi dan tantangan baru dalam lingkungan kerja profesional.
+                Alongside my IT Support responsibilities, I have a strong interest in software development and hands-on experience in building web-based applications. My experience covers the development process from initial planning and system design to frontend and backend implementation,
+                database integration, deployment, and application maintenance. I enjoy transforming ideas and requirements into functional applications that provide practical solutions to real-world problems. Working across both IT support and software development has helped me
+                develop a broader understanding of technology, from maintaining existing systems to creating new solutions. I value analytical thinking, problem-solving, collaboration, and adaptability, and I am continuously motivated to learn new technologies,
+                improve my technical capabilities, and grow as an IT professional.
               </Text>
             </Stack>
           </Stack>

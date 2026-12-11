@@ -8,9 +8,13 @@ import { FaBriefcase, FaDatabase, FaDocker, FaFigma, FaGear, FaGitAlt, FaHtml5, 
 import { GrReactjs } from "react-icons/gr";
 import { IoCodeSlash, IoLogoJavascript, IoRocketSharp } from "react-icons/io5";
 import { MdOutlineMonitor } from "react-icons/md";
-import { SiExpress, SiJavascript, SiMysql, SiNginx, SiPhp, SiPostman, SiPrisma } from "react-icons/si";
+import { SiDrizzle, SiExpress, SiJavascript, SiMysql, SiNginx, SiPhp, SiPostman, SiPrisma } from "react-icons/si";
 
-export default function Skills() {
+interface Props {
+    projectCount: number;
+}
+
+export default function Skills({ projectCount }: Props) {
     const items = [
         { icon: FaLaravel, label: "Laravel", color: "#FF2D20" },
         { icon: BiLogoPostgresql, label: "PostgreSQL", color: "#336791" },
@@ -23,11 +27,12 @@ export default function Skills() {
         { icon: SiExpress, label: "ExpressJS", color: "#FFFFFF" },
         { icon: SiPrisma, label: "Prisma", color: "#2D3748" },
         { icon: SiJavascript, label: "JavaScript", color: "#F7DF1E" },
+        { icon: SiDrizzle, label: "Drizzle", color: "#2fa707" },
     ];
 
     const countCard = [
         { logo: <IoCodeSlash size="40px" color="var(--text-primary)" />, counter: "10+", label: "Technologies Used" },
-        { logo: <IoRocketSharp size="40px" color="var(--text-primary)" />, counter: "5+", label: "Projects Build" },
+        { logo: <IoRocketSharp size="40px" color="var(--text-primary)" />, counter: `${projectCount > 10 ? "10+" : projectCount}`, label: "Project Builds" },
         { logo: <FaBriefcase size="40px" color="var(--text-primary)" />, counter: "2+", label: "Years Experience" }
     ];
 
@@ -36,26 +41,26 @@ export default function Skills() {
             cardTitle: "Frontend",
             icon: <MdOutlineMonitor size="20px" color="#8D9EFF" />,
             cardContent: [
-            {
-                icon: <FaReact size="20px" color="#61DAFB" />,
-                label: "React",
-                status: "Daily Use",
-            },
-            {
-                icon: <BsTypescript size="20px" color="#3178C6" />,
-                label: "TypeScript",
-                status: "Daily Use",
-            },
-            {
-                icon: <IoLogoJavascript size="20px" color="#F7DF1E" />,
-                label: "JavaScript",
-                status: "Daily Use",
-            },
-            {
-                icon: <FaHtml5 size="20px" color="#E34F26" />,
-                label: "HTML/CSS",
-                status: "Experienced",
-            },
+                {
+                    icon: <FaReact size="20px" color="#61DAFB" />,
+                    label: "React",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <BsTypescript size="20px" color="#3178C6" />,
+                    label: "TypeScript",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <IoLogoJavascript size="20px" color="#F7DF1E" />,
+                    label: "JavaScript",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <FaHtml5 size="20px" color="#E34F26" />,
+                    label: "HTML/CSS",
+                    status: "Advanced",
+                }
             ],
         },
 
@@ -63,26 +68,26 @@ export default function Skills() {
             cardTitle: "Backend",
             icon: <AiFillDatabase size="20px" color="#B8BFFF" />,
             cardContent: [
-            {
-                icon: <FaLaravel size="20px" color="#FF2D20" />,
-                label: "Laravel",
-                status: "Daily Use",
-            },
-            {
-                icon: <SiExpress size="20px" color="#A7B0D4" />,
-                label: "ExpressJS",
-                status: "Daily Use",
-            },
-            {
-                icon: <SiPhp size="20px" color="#777BB4" />,
-                label: "PHP",
-                status: "Daily Use",
-            },
-            {
-                icon: <FaGear size="20px" color="#8D9EFF" />,
-                label: "REST API",
-                status: "Experienced",
-            },
+                {
+                    icon: <SiExpress size="20px" color="#A7B0D4" />,
+                    label: "ExpressJS",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <FaLaravel size="20px" color="#FF2D20" />,
+                    label: "Laravel",
+                    status: "Familiar",
+                },
+                {
+                    icon: <SiPhp size="20px" color="#777BB4" />,
+                    label: "PHP",
+                    status: "Familiar",
+                },
+                {
+                    icon: <FaGear size="20px" color="#8D9EFF" />,
+                    label: "REST API",
+                    status: "Intermediate",
+                }
             ],
         },
 
@@ -90,21 +95,26 @@ export default function Skills() {
             cardTitle: "Database",
             icon: <FaDatabase size="20px" color="#C9D2FF" />,
             cardContent: [
-            {
-                icon: <BiLogoPostgresql size="20px" color="#336791" />,
-                label: "PostgreSQL",
-                status: "Experienced",
-            },
-            {
-                icon: <SiMysql size="20px" color="#4479A1" />,
-                label: "MySQL",
-                status: "Experienced",
-            },
-            {
-                icon: <SiPrisma size="20px" color="#5A67D8" />,
-                label: "Prisma",
-                status: "Daily Use",
-            },
+                {
+                    icon: <BiLogoPostgresql size="20px" color="#336791" />,
+                    label: "PostgreSQL",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <SiMysql size="20px" color="#4479A1" />,
+                    label: "MySQL",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <SiPrisma size="20px" color="#5A67D8" />,
+                    label: "Prisma",
+                    status: "Basic",
+                },
+                {
+                    icon: <SiDrizzle size="20px" color="#2fa707" />,
+                    label: "Drizzle",
+                    status: "Basic",
+                }
             ],
         },
 
@@ -112,26 +122,26 @@ export default function Skills() {
             cardTitle: "DevOps & Tools",
             icon: <FaTools size="20px" color="#8D9EFF" />,
             cardContent: [
-            {
-                icon: <FaDocker size="20px" color="#2496ED" />,
-                label: "Docker",
-                status: "Daily Use",
-            },
-            {
-                icon: <FaGitAlt size="20px" color="#F05032" />,
-                label: "Git",
-                status: "Daily Use",
-            },
-            {
-                icon: <SiNginx size="20px" color="#009639" />,
-                label: "Nginx",
-                status: "Basic",
-            },
-            {
-                icon: <FaLinux size="20px" color="#FCC624" />,
-                label: "Linux",
-                status: "Basic",
-            },
+                {
+                    icon: <FaDocker size="20px" color="#2496ED" />,
+                    label: "Docker",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <FaGitAlt size="20px" color="#F05032" />,
+                    label: "Git",
+                    status: "Advanced",
+                },
+                {
+                    icon: <SiNginx size="20px" color="#009639" />,
+                    label: "Nginx",
+                    status: "Intermediate",
+                },
+                {
+                    icon: <FaLinux size="20px" color="#FCC624" />,
+                    label: "Linux",
+                    status: "Basic",
+                }
             ],
         },
 
@@ -139,21 +149,21 @@ export default function Skills() {
             cardTitle: "Others",
             icon: <BsThreeDots size="20px" color="#B8BFFF" />,
             cardContent: [
-            {
-                icon: <BiLogoVisualStudio size="20px" color="#007ACC" />,
-                label: "VS Code",
-                status: "Daily Use",
-            },
-            {
-                icon: <SiPostman size="20px" color="#FF6C37" />,
-                label: "Postman",
-                status: "Daily Use",
-            },
-            {
-                icon: <FaFigma size="20px" color="#A259FF" />,
-                label: "Figma",
-                status: "Basic",
-            },
+                {
+                    icon: <BiLogoVisualStudio size="20px" color="#007ACC" />,
+                    label: "VS Code",
+                    status: "Advanced",
+                },
+                {
+                    icon: <SiPostman size="20px" color="#FF6C37" />,
+                    label: "Postman",
+                    status: "Advanced",
+                },
+                {
+                    icon: <FaFigma size="20px" color="#A259FF" />,
+                    label: "Figma",
+                    status: "Intermediate",
+                }
             ],
         },
     ];

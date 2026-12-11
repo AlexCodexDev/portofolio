@@ -32,7 +32,7 @@ export default function Home() {
                   margin="0"
                   fontWeight="bold"
                 >
-                  Hi, i'm
+                  Hi, I'm
                 </Heading>
                 <Heading
                   fontSize={{ base: "4xl", md: "5xl", lg: "6xl" }}
@@ -46,12 +46,20 @@ export default function Home() {
                 >
                   ALEXCODEX
                 </Heading>
-                <Box>
-                  <HStack gapX={2}>
-                    <StarsIcon color="var(--btn-primary)" size="15px" />
-                    <Text color="var(--text-primary)">Full Stack Developer</Text>
-                  </HStack>
-                </Box>
+                <VStack gapY={1} align="flex-start">
+                  <Box>
+                    <HStack gapX={2}>
+                      <StarsIcon color="var(--btn-primary)" size="15px" />
+                      <Text color="var(--text-primary)">Full Stack Developer</Text>
+                    </HStack>
+                  </Box>
+                  <Box>
+                    <HStack gapX={2}>
+                      <StarsIcon color="var(--btn-primary)" size="15px" />
+                      <Text color="var(--text-primary)">IT Support</Text>
+                    </HStack>
+                  </Box>
+                </VStack>
                 <Text>I build modern web application focused on performance, scalability and user experience.</Text>
                 <VStack
                   align={{ base: "center", lg: "start" }}
@@ -121,7 +129,10 @@ export default function Home() {
                           <FaGithub size="20px" />
                         </Box>
                       </Link>
-                      <Link>
+                      <Link
+                        href="https://www.linkedin.com/in/alex-codex-7abbb7406/"
+                        target="_blank"
+                      >
                         <Box
                           backgroundColor="var(--text-primary)"
                           color="var(--bg-primary)"

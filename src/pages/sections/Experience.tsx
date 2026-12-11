@@ -1,17 +1,22 @@
 import { Badge, Box, Card, CardTitle, Flex, Grid, GridItem, Heading, HStack, Icon, Separator, Stack, Text, VStack } from "@chakra-ui/react";
 import { Stars } from "lucide-react";
-import { FaBootstrap, FaBriefcase, FaLaravel, FaReact } from "react-icons/fa6";
-import { SiExpress, SiMysql } from "react-icons/si";
+import { DiJqueryLogo } from "react-icons/di";
+import { FaNetworkWired, FaUserCog } from "react-icons/fa";
+import { FaBootstrap, FaBriefcase, FaComputer, FaLaravel } from "react-icons/fa6";
+import { GrHostMaintenance, GrTroubleshoot } from "react-icons/gr";
+import { HiWrenchScrewdriver } from "react-icons/hi2";
+import { SiMysql } from "react-icons/si";
 
 export default function Experience() {
     const experiences = [
         {
             date: "Nov 2021 - Dec 2021",
-            title: "Backend Developer",
+            title: "Frontend & Backend Developer",
             jobTipe: "Intership",
             description: "Building modern, responsive web applications using Laravel, Bootstrap 5 and MySQL. Focused on performance, clean code and great user experience.",
             tools: [
                 { icon: <FaLaravel />, label: "Laravel" },
+                { icon: <DiJqueryLogo />, label: "JQuery" },
                 { icon: <FaBootstrap />, label: "Bootstrap 5" },
                 { icon: <SiMysql />, label: "MySQL" }
             ]
@@ -23,6 +28,7 @@ export default function Experience() {
             description: "Building modern, responsive web applications using Laravel, Bootstrap 5 and MySQL. Focused on performance, clean code and great user experience.",
             tools: [
                 { icon: <FaLaravel />, label: "Laravel" },
+                { icon: <DiJqueryLogo />, label: "JQuery" },
                 { icon: <FaBootstrap />, label: "Bootstrap 5" },
                 { icon: <SiMysql />, label: "MySQL" }
             ]
@@ -31,13 +37,14 @@ export default function Experience() {
             date: "Aug 2024 - Present",
             title: "IT Support",
             jobTipe: "Full-time",
-            description: "Building modern, responsive web applications using Laravel, Bootstrap 5 and MySQL. Focused on performance, clean code and great user experience.",
+            description: "Responsible for maintaining IT systems and supporting daily technical operations, including hardware and software troubleshooting, network connectivity diagnostics, device configuration, and routine system maintenance. Providing technical assistance to users, resolving IT-related issues, and helping ensure the reliability and smooth operation of the company's IT infrastructure.",
             tools: [
-                { icon: <FaLaravel />, label: "Laravel" },
-                { icon: <FaReact />, label: "React" },
-                { icon: <SiExpress />, label: "ExpressJS" },
-                { icon: <SiMysql />, label: "MySQL" },
-                { icon: <FaBootstrap />, label: "Bootstrap 5" },
+                { icon: <GrTroubleshoot />, label: "Hardware and Software Troubleshooting" },
+                { icon: <GrHostMaintenance />, label: "IT Infrastructure Reliability" },
+                { icon: <HiWrenchScrewdriver />, label: "IT System Maintenance" },
+                { icon: <FaNetworkWired />, label: "Network Diagnostic" },
+                { icon: <FaUserCog />, label: "Technical Support & User Assistance" },
+                { icon: <FaComputer />, label: "Device Configuration" },
             ]
         }
     ]
