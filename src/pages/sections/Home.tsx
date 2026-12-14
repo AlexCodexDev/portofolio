@@ -5,6 +5,7 @@ import { FaSquareInstagram } from "react-icons/fa6";
 import { IoLocationSharp } from "react-icons/io5";
 import { MdOutlineWork } from "react-icons/md";
 import logo from "../../assets/alexcodex.svg";
+import { TbTipJar } from "react-icons/tb";
 
 export default function Home() {
   return (
@@ -150,6 +151,19 @@ export default function Home() {
                           padding="4px"
                         >
                           <FaSquareInstagram size="20px" />
+                        </Box>
+                      </Link>
+                      <Link
+                        href="https://trakteer.id/alex_codex/tip"
+                        target="_blank"
+                      >
+                        <Box
+                          backgroundColor="var(--text-primary)"
+                          color="var(--bg-primary)"
+                          borderRadius="full"
+                          padding="4px"
+                        >
+                          <TbTipJar size="20px" />
                         </Box>
                       </Link>
                     </HStack>
