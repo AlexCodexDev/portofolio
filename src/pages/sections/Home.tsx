@@ -1,11 +1,8 @@
-import { Box, Button, Flex, Heading, HStack, Image, Link, Stack, Text, VStack } from "@chakra-ui/react";
+import { Box, Button, Flex, Heading, HStack, Image, Stack, Text, VStack } from "@chakra-ui/react";
 import { ArrowRightIcon, StarsIcon } from "lucide-react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { FaSquareInstagram } from "react-icons/fa6";
 import { IoLocationSharp } from "react-icons/io5";
 import { MdOutlineWork } from "react-icons/md";
 import logo from "../../assets/alexcodex.svg";
-import { TbTipJar } from "react-icons/tb";
 
 export default function Home() {
   const scrollToSection = (sectionId: string) => {
