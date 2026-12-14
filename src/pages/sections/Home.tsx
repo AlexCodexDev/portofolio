@@ -8,6 +8,13 @@ import logo from "../../assets/alexcodex.svg";
 import { TbTipJar } from "react-icons/tb";
 
 export default function Home() {
+  const scrollToSection = (sectionId: string) => {
+    document.getElementById(sectionId)?.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }
+
   return (
     <>
         <Flex
@@ -61,7 +68,7 @@ export default function Home() {
                     </HStack>
                   </Box>
                 </VStack>
-                <Text>I build modern web application focused on performance, scalability and user experience.</Text>
+                <Text>I build modern web applications focused on performance, scalability and great user experiences.</Text>
                 <VStack
                   align={{ base: "center", lg: "start" }}
                 >
@@ -79,97 +86,111 @@ export default function Home() {
                   </HStack>
                 </VStack>
               </Stack>
-              <Box>
-                <Stack
-                  direction={{ base: "column", sm: "row" }}
-                  w={{ base: "100%", sm: "auto" }}
-                >
-                  <Button
+              <Stack>
+                <Box>
+                  <Stack
+                    direction={{ base: "column", sm: "row" }}
                     w={{ base: "100%", sm: "auto" }}
-                    backgroundColor="var(--btn-primary)"
-                    _hover={{
-                      backgroundColor: "var(--btn-primary-hover)"
-                    }}
                   >
-                    <Text color="var(--bg-primary)">View My Project</Text>
-                    <ArrowRightIcon color="var(--bg-primary)" />
-                  </Button>
-                  <Button
-                    w={{ base: "100%", sm: "auto" }}
-                    variant="outline"
-                    borderColor="var(--btn-primary)"
-                    _hover={{
-                      backgroundColor: "var(--bg-secondary)"
-                    }}
+                    <Button
+                      onClick={() => scrollToSection("projects")}
+                      w={{ base: "100%", sm: "auto" }}
+                      backgroundColor="var(--btn-primary)"
+                      _hover={{
+                        backgroundColor: "var(--btn-primary-hover)"
+                      }}
+                    >
+                      <Text color="var(--bg-primary)">View My Project</Text>
+                      <ArrowRightIcon color="var(--bg-primary)" />
+                    </Button>
+                    <Button
+                      onClick={() => scrollToSection("contact")}
+                      w={{ base: "100%", sm: "auto" }}
+                      variant="outline"
+                      borderColor="var(--btn-primary)"
+                      _hover={{
+                        backgroundColor: "var(--bg-secondary)"
+                      }}
+                    >
+                      <Text color="var(--text-primary)">Contact Me</Text>
+                      <ArrowRightIcon color="var(--text-primary)" />
+                    </Button>
+                  </Stack>
+                </Box>
+                <Box>
+                  <Stack
+                    direction="row"
+                    align="center"
+                    justify={{ base: "center", lg: "start" }}
+                    gap={2}
                   >
-                    <Text color="var(--text-primary)">Contact Me</Text>
-                    <ArrowRightIcon color="var(--text-primary)" />
-                  </Button>
-                </Stack>
-              </Box>
-              <Box>
-                <Stack
-                  direction="row"
-                  align="center"
-                  justify={{ base: "center", lg: "start" }}
-                  gap={4}
-                >
-                  <Text color="var(--text-primary)">Follow Me</Text>
-                  <Box>
-                    <HStack gapX={2}>
-                      <Link
-                        href="https://github.com/AlexCodexDev"
-                        target="_blank"
-                      >
-                        <Box
-                          backgroundColor="var(--text-primary)"
-                          color="var(--bg-primary)"
-                          borderRadius="full"
-                          padding="4px"
+                    <Text
+                      color="var(--btn-primary)"
+                      fontSize={17}
+                      fontWeight="semibold"
+                    >
+                      Building
+                    </Text>
+                    <Box w="1.5" h="1.5" rounded="full" bgColor="var(--btn-primary)"></Box>
+                    <Text
+                      color="var(--btn-primary)"
+                      fontSize={17}
+                      fontWeight="semibold"
+                    >
+                      Supporting
+                    </Text>
+                    <Box w="1.5" h="1.5" rounded="full" bgColor="var(--btn-primary)"></Box>
+                    <Text
+                      color="var(--btn-primary)"
+                      fontSize={17}
+                      fontWeight="semibold"
+                    >
+                      Creating
+                    </Text>
+                    {/* <Text color="var(--text-primary)">Follow Me</Text>
+                    <Box>
+                      <HStack gapX={2}>
+                        <Link
+                          href="https://github.com/AlexCodexDev"
+                          target="_blank"
                         >
-                          <FaGithub size="20px" />
-                        </Box>
-                      </Link>
-                      <Link
-                        href="https://www.linkedin.com/in/alex-codex-7abbb7406/"
-                        target="_blank"
-                      >
-                        <Box
-                          backgroundColor="var(--text-primary)"
-                          color="var(--bg-primary)"
-                          borderRadius="full"
-                          padding="4px"
+                          <Box
+                            backgroundColor="var(--text-primary)"
+                            color="var(--bg-primary)"
+                            borderRadius="full"
+                            padding="4px"
+                          >
+                            <FaGithub size="20px" />
+                          </Box>
+                        </Link>
+                        <Link
+                          href="https://www.linkedin.com/in/alex-codex-7abbb7406/"
+                          target="_blank"
                         >
-                          <FaLinkedin size="20px" />
-                        </Box>
-                      </Link>
-                      <Link>
-                        <Box
-                          backgroundColor="var(--text-primary)"
-                          color="var(--bg-primary)"
-                          borderRadius="full"
-                          padding="4px"
-                        >
-                          <FaSquareInstagram size="20px" />
-                        </Box>
-                      </Link>
-                      <Link
-                        href="https://trakteer.id/alex_codex/tip"
-                        target="_blank"
-                      >
-                        <Box
-                          backgroundColor="var(--text-primary)"
-                          color="var(--bg-primary)"
-                          borderRadius="full"
-                          padding="4px"
-                        >
-                          <TbTipJar size="20px" />
-                        </Box>
-                      </Link>
-                    </HStack>
-                  </Box>
-                </Stack>
-              </Box>
+                          <Box
+                            backgroundColor="var(--text-primary)"
+                            color="var(--bg-primary)"
+                            borderRadius="full"
+                            padding="4px"
+                          >
+                            <FaLinkedin size="20px" />
+                          </Box>
+                        </Link>
+                        <Link>
+                          <Box
+                            backgroundColor="var(--text-primary)"
+                            color="var(--bg-primary)"
+                            borderRadius="full"
+                            padding="4px"
+                          >
+                            <FaSquareInstagram size="20px" />
+                          </Box>
+                        </Link>
+                      </HStack>
+                    </Box> */}
+                  </Stack>
+                </Box>
+              </Stack>
             </Stack>
           </Flex>
           <Box

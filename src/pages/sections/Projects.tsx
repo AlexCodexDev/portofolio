@@ -2,6 +2,7 @@ import { Badge, Button, Card, CardTitle, Flex, Grid, GridItem, Heading, HStack, 
 import logo from "../../assets/alexcodex.svg";
 import { FaGithub } from "react-icons/fa6";
 import { Stars } from "lucide-react";
+import { useEffect } from "react";
 
 interface Props {
     count: (total: number) => void;
@@ -60,7 +61,10 @@ export default function Projects({ count }: Props) {
         },
     ];
 
-    count(projects.length);
+    useEffect(() => {
+        count(projects.length);
+    }, [count, projects.length]);
+
 
   return (
     <>
