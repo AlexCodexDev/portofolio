@@ -1,6 +1,6 @@
 import { Box, Button, Drawer, Flex, HStack, IconButton, Image, Portal, Text, useDisclosure, VStack } from "@chakra-ui/react";
 import logo from "../../assets/alexcodex.svg";
-import { Download, Menu, X } from "lucide-react";
+import { Eye, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function Header() {
@@ -85,6 +85,7 @@ export default function Header() {
           </HStack>
           <HStack>
             <Button
+              asChild
               display={{ base: "none", lg: "flex" }}
               backgroundColor="var(--btn-primary)"
               borderRadius="4px"
@@ -93,7 +94,14 @@ export default function Header() {
                 backgroundColor: "var(--btn-primary-hover)"
               }}
             >
-              <Text color="var(--bg-secondary)">Download CV</Text><Download color="var(--bg-secondary)" />  
+              <a
+                href="/cv_alexander.pdf"
+                target="_blank"
+                rel="noopened noreferrer"
+              >
+                <Eye color="var(--bg-secondary)" />
+                <Text color="var(--bg-secondary)">View CV</Text>
+              </a>
             </Button>
 
             <Drawer.Root placement="end" open={open} onOpenChange={(e) => setOpen(e.open)}>
@@ -141,7 +149,7 @@ export default function Header() {
                               variant="ghost"
                               w="100%"
                               color="var(--text-primary)"
-                              onClick={() => { document.getElementById(item.id)?.scrollIntoView({ behavior: "smooth" }), setOpen(false) }}
+                              onClick={() => { document.getElementById(item.id)?.scrollIntoView({ behavior: "smooth" }); setOpen(false) }}
                               _hover={{
                                 backgroundColor: "var(--bg-secondary)"
                               }}
@@ -152,6 +160,7 @@ export default function Header() {
                         ))}
 
                         <Button
+                          asChild
                           backgroundColor="var(--btn-primary)"
                           borderRadius="4px"
                           padding="16px"
@@ -159,7 +168,14 @@ export default function Header() {
                             backgroundColor: "var(--btn-primary-hover)"
                           }}
                         >
-                          <Text color="var(--bg-secondary)">Download CV</Text><Download color="var(--bg-secondary)" />  
+                          <a
+                            href="/cv_alexander.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <Eye color="var(--bg-secondary)" />
+                            <Text color="var(--bg-secondary)">View CV</Text>
+                          </a>
                         </Button>
                       </VStack>
                     </Drawer.Body>

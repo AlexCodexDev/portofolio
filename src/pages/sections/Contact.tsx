@@ -1,7 +1,7 @@
 import { Box, Button, Flex, Heading, HStack, Icon, Link, Separator, Stack, Text } from "@chakra-ui/react";
 import { ArrowRight, Mail, Phone, Stars } from "lucide-react";
 import { CiCoffeeCup } from "react-icons/ci";
-import { FaGithub, FaInstagram, FaLinkedin, FaXTwitter } from "react-icons/fa6";
+import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa6";
 
 export default function Contact() {
     return (
@@ -17,11 +17,13 @@ export default function Contact() {
                 justify={{ base: "center", lg: "end" }}
                 align="center"
                 backgroundColor="var(--bg-primary)"
-                direction={{ base: "column-reverse", lg: "column" }}
+                direction="column"
             >
                 <Flex
                     w="full"
                     align="center"
+                    direction={{ base: "column", lg: "row" }}
+                    gap={{ base: 6, lg: 2 }}
                 >
                     <Stack
                         flex={{ base: 0, lg: "2" }}
@@ -114,18 +116,11 @@ export default function Contact() {
                                         <FaLinkedin size="30px" />
                                     </Link>
                                     <Link
-                                        href=""
+                                        href="https://www.instagram.com/alexcodexdev/"
                                         color="var(--text-primary)"
                                         target="_blank"
                                     >
                                         <FaInstagram size="30px" />
-                                    </Link>
-                                    <Link
-                                        href=""
-                                        color="var(--text-primary)"
-                                        target="_blank"
-                                    >
-                                        <FaXTwitter size="30px" />
                                     </Link>
                                 </Stack>
                             </Stack>

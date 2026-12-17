@@ -155,20 +155,22 @@ export default function Projects({ count }: Props) {
                                 </VStack>
                             </Card.Body>
                             <Card.Footer>
-                                <Button
-                                    asChild
-                                    variant="solid"
-                                    backgroundColor="var(--btn-primary)"
-                                    borderColor="var(--bg-primary)"
-                                    color="var(--bg-primary)"
-                                    _hover={{
-                                        backgroundColor: "var(--btn-primary-hover)"
-                                    }}
-                                >
-                                    <a href={item.github} target="_blank" rel="noopener noreferrer">
-                                        <FaGithub /> Github
-                                    </a>
-                                </Button>
+                                {item.github !== "" && (
+                                    <Button
+                                        asChild
+                                        variant="solid"
+                                        backgroundColor="var(--btn-primary)"
+                                        borderColor="var(--bg-primary)"
+                                        color="var(--bg-primary)"
+                                        _hover={{
+                                            backgroundColor: "var(--btn-primary-hover)"
+                                        }}
+                                    >
+                                        <a href={item.github} target="_blank" rel="noopener noreferrer">
+                                            <FaGithub /> Github
+                                        </a>
+                                    </Button>
+                                )}
                             </Card.Footer>
                         </Card.Root>
                     </GridItem>

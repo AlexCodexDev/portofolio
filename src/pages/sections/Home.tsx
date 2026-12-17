@@ -123,23 +123,23 @@ export default function Home() {
                   >
                     <Text
                       color="var(--btn-primary)"
-                      fontSize={17}
+                      fontSize={14}
                       fontWeight="semibold"
                     >
                       Building
                     </Text>
-                    <Box w="1.5" h="1.5" rounded="full" bgColor="var(--btn-primary)"></Box>
+                    <Box w="1" h="1" rounded="full" bgColor="var(--btn-primary)"></Box>
                     <Text
                       color="var(--btn-primary)"
-                      fontSize={17}
+                      fontSize={14}
                       fontWeight="semibold"
                     >
                       Supporting
                     </Text>
-                    <Box w="1.5" h="1.5" rounded="full" bgColor="var(--btn-primary)"></Box>
+                    <Box w="1" h="1" rounded="full" bgColor="var(--btn-primary)"></Box>
                     <Text
                       color="var(--btn-primary)"
-                      fontSize={17}
+                      fontSize={14}
                       fontWeight="semibold"
                     >
                       Creating
