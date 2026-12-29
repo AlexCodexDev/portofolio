@@ -14,8 +14,8 @@ export default function Body() {
     <>
       <Flex as="main" py={8} flex="1" align="start" direction="column" gapY={10}>
         <Home />
-        <About />
-        <Skills projectCount={projectCounter} />
+        <About projectCount={projectCounter} />
+        <Skills />
         <Projects count={setProjectCounter} />
         <Experience />
         <Contact />

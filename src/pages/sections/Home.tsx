@@ -2,7 +2,7 @@ import { Box, Button, Flex, Heading, HStack, Image, Stack, Text, VStack } from "
 import { ArrowRightIcon, StarsIcon } from "lucide-react";
 import { IoLocationSharp } from "react-icons/io5";
 import { MdOutlineWork } from "react-icons/md";
-import logo from "../../assets/alexcodex.svg";
+import logo from "../../assets/alegpng.svg";
 
 export default function Home() {
   const scrollToSection = (sectionId: string) => {
@@ -22,7 +22,7 @@ export default function Home() {
           justify="space-between"
           align="center"
           pt={{ base: "100px", lg: "80px" }}
-          px={{ base: 6, md: 12, lg: 20, xl: 32 }}
+          px={{ base: 6, md: 12, lg: 20, xl: 44 }}
           gap={{ base: 12, lg: 0 }}
         >
           <Flex
@@ -30,27 +30,36 @@ export default function Home() {
             justify="center"
             textAlign={{ base: "center", lg: "left" }}
           >
-            <Stack gapY={8}>
+            <Stack
+              gapY={8}
+              width="90%"
+            >
               <Stack gap={4}>
-                <Heading
-                  fontSize={{ base: "2xl", lg: "3xl" }}
-                  margin="0"
-                  fontWeight="bold"
+                <VStack
+                  alignItems="start"
+                  gap={1}
                 >
-                  Hi, I'm
-                </Heading>
-                <Heading
-                  fontSize={{ base: "4xl", md: "5xl", lg: "6xl" }}
-                  margin="0"
-                  lineHeight="1"
-                  fontWeight="bold"
-                  bgGradient="to-r"
-                  gradientFrom="var(--btn-primary)"
-                  gradientTo="var(--text-primary)"
-                  bgClip="text"
-                >
-                  ALEXCODEX
-                </Heading>
+                  <Heading
+                    fontSize={{ base: "2xl", lg: "3xl" }}
+                    margin="0"
+                    fontWeight="bold"
+                  >
+                    Hi, I'm
+                  </Heading>
+                  <Heading
+                    fontSize={{ base: "4xl", md: "5xl", lg: "6xl" }}
+                    margin="0"
+                    lineHeight="1"
+                    fontWeight="bold"
+                    bgGradient="to-r"
+                    gradientFrom="var(--btn-primary)"
+                    gradientTo="var(--text-primary)"
+                    bgClip="text"
+                  >
+                    ALEXANDER
+                  </Heading>
+                  <Text>Also known as AlexCodex.</Text>
+                </VStack>
                 <VStack gapY={1} align="flex-start">
                   <Box>
                     <HStack gapX={2}>
@@ -65,7 +74,7 @@ export default function Home() {
                     </HStack>
                   </Box>
                 </VStack>
-                <Text>I build modern web applications focused on performance, scalability and great user experiences.</Text>
+                <Text>I support, maintain, and troubleshoot IT systems while building modern web applications focused on reliability, performance, and great user experiences.</Text>
                 <VStack
                   align={{ base: "center", lg: "start" }}
                 >
@@ -144,47 +153,6 @@ export default function Home() {
                     >
                       Creating
                     </Text>
-                    {/* <Text color="var(--text-primary)">Follow Me</Text>
-                    <Box>
-                      <HStack gapX={2}>
-                        <Link
-                          href="https://github.com/AlexCodexDev"
-                          target="_blank"
-                        >
-                          <Box
-                            backgroundColor="var(--text-primary)"
-                            color="var(--bg-primary)"
-                            borderRadius="full"
-                            padding="4px"
-                          >
-                            <FaGithub size="20px" />
-                          </Box>
-                        </Link>
-                        <Link
-                          href="https://www.linkedin.com/in/alex-codex-7abbb7406/"
-                          target="_blank"
-                        >
-                          <Box
-                            backgroundColor="var(--text-primary)"
-                            color="var(--bg-primary)"
-                            borderRadius="full"
-                            padding="4px"
-                          >
-                            <FaLinkedin size="20px" />
-                          </Box>
-                        </Link>
-                        <Link>
-                          <Box
-                            backgroundColor="var(--text-primary)"
-                            color="var(--bg-primary)"
-                            borderRadius="full"
-                            padding="4px"
-                          >
-                            <FaSquareInstagram size="20px" />
-                          </Box>
-                        </Link>
-                      </HStack>
-                    </Box> */}
                   </Stack>
                 </Box>
               </Stack>
@@ -192,13 +160,34 @@ export default function Home() {
           </Flex>
           <Box
             flex="1"
+            display="flex"
+            justifyContent="center"
           >
-            <Image
-              src={logo}
-              w={{ base: "55%", md: "40%", lg: "100%" }}
-              mx="auto"
-              alt="Profile"
-            />
+            <Box
+              position="relative"
+              w="860px"
+              h="860px"
+              bgImage={`
+                linear-gradient(
+                  to bottom,
+                  rgba(141, 158, 255, 1),
+                  rgba(4, 8, 26, 0),
+                  transparent 100%
+                );
+              `}
+              rounded="full"
+            >
+              <Box
+                position="absolute"
+              >
+                <Image
+                  src={logo}
+                  w={{ base: "55%", md: "40%", lg: "100%" }}
+                  mx="auto"
+                  alt="Profile"
+                />
+              </Box>
+            </Box>
           </Box>
         </Flex>
     </>

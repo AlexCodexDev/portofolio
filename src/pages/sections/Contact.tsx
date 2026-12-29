@@ -188,9 +188,10 @@ export default function Contact() {
                 <Separator display={{ base: "none", lg: "block" }} borderColor="white" orientation="horizontal" />
                 <Stack
                     w="full"
-                    align="start"
+                    align="center"
                     bgColor="var(--bg-secondary)"
-                    p="8"
+                    px="8"
+                    py="4"
                     rounded="8"
                 >
                     <Heading

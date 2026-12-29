@@ -9,7 +9,8 @@ export default function Home() {
       <Flex
         flexDirection="column"
         minH="100dvh"
-        minW="100dvw"
+        minW="0"
+        w="100%"
       >
         <Header />
         <Body />

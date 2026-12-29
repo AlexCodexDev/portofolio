@@ -4,36 +4,24 @@ import { AiFillDatabase } from "react-icons/ai";
 import { BiLogoPostgresql, BiLogoVisualStudio } from "react-icons/bi";
 import { BsThreeDots, BsTypescript } from "react-icons/bs";
 import { FaTools } from "react-icons/fa";
-import { FaBriefcase, FaDatabase, FaDocker, FaFigma, FaGear, FaGitAlt, FaHtml5, FaLaravel, FaLinux, FaReact  } from "react-icons/fa6";
+import { FaDatabase, FaDocker, FaFigma, FaGear, FaGitAlt, FaHtml5, FaLaravel, FaLinux, FaReact  } from "react-icons/fa6";
 import { GrReactjs } from "react-icons/gr";
-import { IoCodeSlash, IoLogoJavascript, IoRocketSharp } from "react-icons/io5";
+import { IoLogoJavascript } from "react-icons/io5";
 import { MdOutlineMonitor } from "react-icons/md";
 import { SiDrizzle, SiExpress, SiJavascript, SiMysql, SiNginx, SiPhp, SiPostman, SiPrisma } from "react-icons/si";
 
-interface Props {
-    projectCount: number;
-}
-
-export default function Skills({ projectCount }: Props) {
+export default function Skills() {
     const items = [
-        { icon: FaLaravel, label: "Laravel", color: "#FF2D20" },
+        { icon: GrReactjs, label: "React", color: "#61DAFB" },
+        { icon: SiExpress, label: "ExpressJS", color: "#FFFFFF" },
+        { icon: SiJavascript, label: "JavaScript", color: "#F7DF1E" },
+        { icon: BsTypescript, label: "TypeScript", color: "#3178C6" },
         { icon: BiLogoPostgresql, label: "PostgreSQL", color: "#336791" },
         { icon: SiMysql, label: "MySQL", color: "#4479A1" },
-        { icon: GrReactjs, label: "ReactJS", color: "#61DAFB" },
-        { icon: SiPhp, label: "PHP", color: "#777BB4" },
-        { icon: BsTypescript, label: "TypeScript", color: "#3178C6" },
-        { icon: FaDocker, label: "Docker", color: "#2496ED" },
         { icon: FaGitAlt, label: "Git", color: "#F05032" },
-        { icon: SiExpress, label: "ExpressJS", color: "#FFFFFF" },
+        { icon: FaDocker, label: "Docker", color: "#2496ED" },
         { icon: SiPrisma, label: "Prisma", color: "#2D3748" },
-        { icon: SiJavascript, label: "JavaScript", color: "#F7DF1E" },
         { icon: SiDrizzle, label: "Drizzle", color: "#2fa707" },
-    ];
-
-    const countCard = [
-        { logo: <IoCodeSlash size="40px" color="var(--text-primary)" />, counter: "10+", label: "Technologies Used" },
-        { logo: <IoRocketSharp size="40px" color="var(--text-primary)" />, counter: `${projectCount > 10 ? "10+" : projectCount}`, label: "Project Builds" },
-        { logo: <FaBriefcase size="40px" color="var(--text-primary)" />, counter: "2+", label: "Years Experience" }
     ];
 
     const tools = [
@@ -223,32 +211,6 @@ export default function Skills({ projectCount }: Props) {
                     direction="column"
                     gap={4}
                 >
-                    <Stack
-                        direction={{ base: "column", lg: "row" }}
-                        justify={{ base: "", lg: "center" }}
-                        gap={{ base: 0, lg: 4 }}
-                    >
-                        {countCard.map((item, index) => (
-                            <Card.Root
-                                key={index}
-                                bgColor="var(--bg-secondary)"
-                                borderColor="var(--bg-secondary)"
-                                marginTop="16px"
-                            >
-                                <CardBody>
-                                    <HStack gapX={8}>
-                                        {item.logo}
-                                        <Stack direction="column">
-                                            <Heading fontSize="30px" margin={0}>{item.counter}</Heading>
-                                            <Text color="var(--text-primary)" margin={0}>
-                                                {item.label}
-                                            </Text>
-                                        </Stack>
-                                    </HStack>
-                                </CardBody>
-                            </Card.Root>
-                        ))}
-                    </Stack>
                     <Stack
                         direction={{ base: "column", lg: "row" }}
                         gap={4}

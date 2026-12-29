@@ -20,7 +20,8 @@ export default function Projects({ count }: Props) {
                 { label: "Bootstrap 5" },
                 { label: "MySQL" }
             ],
-            github: ""
+            github: "",
+            thumbnail: "/FormCustomerPhoto.png"
         },
         {
             title: "Ticketflow",
@@ -32,7 +33,8 @@ export default function Projects({ count }: Props) {
                 { label: "TypeScript" },
                 { label: "Prisma" }
             ],
-            github: "https://github.com/AkatsukiYori/ticketflow"
+            github: "https://github.com/AkatsukiYori/ticketflow",
+            thumbnail: "/TicketflowPhoto.png"
         },
         {
             title: "SigmaBrain",
@@ -45,7 +47,8 @@ export default function Projects({ count }: Props) {
                 { label: "TypeScript" },
                 { label: "MySQL" }
             ],
-            github: "https://github.com/AlexCodexDev/SigmaBrain"
+            github: "https://github.com/AlexCodexDev/SigmaBrain",
+            thumbnail: logo
         },
         {
             title: "CashFlow",
@@ -57,7 +60,8 @@ export default function Projects({ count }: Props) {
                 { label: "TypeScript" },
                 { label: "Drizzle" }
             ],
-            github: "https://github.com/AlexCodexDev/CashFlow"
+            github: "https://github.com/AlexCodexDev/CashFlow",
+            thumbnail: logo
         },
     ];
 
@@ -131,8 +135,10 @@ export default function Projects({ count }: Props) {
                             borderColor="var(--bg-secondary)"
                         >
                             <Image
-                                src={logo}
+                                src={item.thumbnail}
                                 alt="Thumbnail"
+                                loading="lazy"
+                                objectFit="cover"
                             />
                             <Card.Body color="var(--text-primary)" flex="1">
                                 <VStack

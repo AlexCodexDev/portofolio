@@ -54,7 +54,7 @@ export default function Header() {
         >
           <HStack gap={4}>
             <Image src={logo} boxSize={{ base: "50px", lg: "70px" }} borderRadius="full" fit="cover" alt="logo" />
-            <Text display={{ base: "none", sm: "block" }} letterSpacing="10px">ALEXCODEX</Text>
+            <Text display={{ base: "none", sm: "block" }} letterSpacing="10px">ALEXANDER</Text>
           </HStack>
           <HStack
             display={{ base: "none", lg: "flex" }}
